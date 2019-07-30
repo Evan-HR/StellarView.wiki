@@ -11,4 +11,5 @@ Please post any relevant tools/articles/frameworks here for responsive design/cs
 * https://www.youtube.com/watch?v=gH3sBOj6CGA&t=305s --> REALLY good barebones css responsive design tutorial
 * https://tailwindcss.com/
 * https://emotion.sh/docs/introduction (lot of buzz)
-* https://www.styled-components.com/
+* https://www.styled-components.com/ --> my vote (dustin)
+* https://2019.stateofcss.com/technologies/css-in-js/
