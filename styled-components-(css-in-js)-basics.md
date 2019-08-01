@@ -1,6 +1,6 @@
 /* GLOBAL TEMPLATE */
 - maybe remove the index.css stuff, 
-
+```
 import{injectGlobal} from 'styled-components'
 injectGlobal`
 body{
@@ -8,11 +8,12 @@ margin: 0;
 padding: 0;
 font-family: Comic Sans MS; 
 }
-
 `
+```
+
 
 /* BUTTON TEMPLATE */
-
+```
 const Button = styled.a`
   /* This renders the buttons above... Edit me! */
   display: inline-block;
@@ -32,7 +33,8 @@ const Button = styled.a`
 
   `}
 `
-
+```
+```
 render(
   <div>
     <Button
@@ -49,3 +51,4 @@ render(
     </Button>
   </div>
 )
+```
